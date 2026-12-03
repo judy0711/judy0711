@@ -1,4 +1,19 @@
-## Hi there 👋
+## Hi, I am Jingai (Judy) Huang 👋
+
+### 🍀 About Me
+
+I am an undergraduate student studying **Artificial Intelligence and Cognitive Science at Yonsei University**. I am interested in how humans and machines perceive, represent, and understand the world.
+
+### 🧠 Research Interests
+
+- Neuro-AI & Brain Decoding
+- Mechanistic Interpretability
+- Neural Representation Learning
+- Computer Vision
+
+---
+
+[homepage ↗](WEBSITE_URL) · [linkedin ↗]([LINKEDIN_URL](https://www.linkedin.com/in/sourire71/)) · [email ↗](mailto:judyhuang0711@gmail.com)
 
 <!--
 **judy0711/judy0711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
