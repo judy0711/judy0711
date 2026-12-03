@@ -8,7 +8,6 @@ I am an undergraduate student studying **Artificial Intelligence and Cognitive S
 
 - Neuro-AI & Brain Decoding
 - Mechanistic Interpretability
-- Neural Representation Learning
 - Computer Vision
 
 ---
