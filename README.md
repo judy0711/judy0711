@@ -13,7 +13,7 @@ I am an undergraduate student studying **Artificial Intelligence and Cognitive S
 
 ---
 
-[homepage ↗](WEBSITE_URL) · [linkedin ↗]([LINKEDIN_URL](https://www.linkedin.com/in/sourire71/)) · [email ↗](mailto:judyhuang0711@gmail.com)
+[homepage ↗](https://clover71.notion.site/portfolio) · [linkedin ↗](https://www.linkedin.com/in/sourire71/) · [email ↗](mailto:judyhuang0711@gmail.com)
 
 <!--
 **judy0711/judy0711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
